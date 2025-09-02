@@ -1,0 +1,6 @@
+/Users/victorfernandez/Documents/vifernan-lab/camel/camel-jpa/src/main/java/com/redhat/training/MainApp.java
+/Users/victorfernandez/Documents/vifernan-lab/camel/camel-jpa/src/main/java/com/redhat/training/processor/PaymentFraudAnalyzer.java
+/Users/victorfernandez/Documents/vifernan-lab/camel/camel-jpa/src/main/java/com/redhat/training/User.java
+/Users/victorfernandez/Documents/vifernan-lab/camel/camel-jpa/src/main/java/com/redhat/training/UserRoute.java
+/Users/victorfernandez/Documents/vifernan-lab/camel/camel-jpa/src/main/java/com/redhat/training/model/Payment.java
+/Users/victorfernandez/Documents/vifernan-lab/camel/camel-jpa/src/main/java/com/redhat/training/route/PaymentAnalysisRouteBuilder.java

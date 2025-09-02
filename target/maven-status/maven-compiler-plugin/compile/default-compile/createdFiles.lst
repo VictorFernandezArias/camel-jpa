@@ -1,0 +1,6 @@
+com/redhat/training/MainApp.class
+com/example/User.class
+com/redhat/training/route/PaymentAnalysisRouteBuilder.class
+com/redhat/training/processor/PaymentFraudAnalyzer.class
+com/example/UserRoute.class
+com/redhat/training/model/Payment.class
